@@ -5,7 +5,7 @@ linkedin.com/in/shahrukhazhar1 · shahrukhazhar.com
 **Target role:** Product Owner · B2B data, APIs, and developer products
 
 ## PROFESSIONAL SUMMARY
-Product owner–minded builder with 12+ years shipping B2B SaaS and developer tools from discovery through launch and adoption. Currently Product Lead at Marketat and Whizpay, and builder of AdVu (ad analytics Q and A). Strong at customer interviews that go past feature requests, connecting API and data capabilities to real use cases, and making evidence-backed calls on what to pursue, test, defer, or stop. Led product experience for Unlayer’s embeddable builder SDK (developer tools / delivery formats) and Sendoso’s B2B platform during scale; founded Phoenux.Design to embed with founders, PMs, sales, and engineering on prioritization and GTM. Technically fluent across data products, APIs, integrations, and commercial packaging. Comfortable influencing without heavy process.
+Product owner–minded builder with 12+ years shipping B2B SaaS and developer tools from discovery through launch and adoption. Separate current roles: Product Lead at Marketat; Product Lead at Whizpay; Builder / Product Owner of AdVu. Strong at customer interviews that go past feature requests, connecting API and data capabilities to real use cases, and making evidence-backed calls on what to pursue, test, defer, or stop. Led product experience for Unlayer’s embeddable builder SDK (developer tools / delivery formats) and Sendoso’s B2B platform during scale; founded Phoenux.Design to embed with founders, PMs, sales, and engineering on prioritization and GTM. Technically fluent across data products, APIs, integrations, and commercial packaging. Comfortable influencing without heavy process.
 
 ## CORE COMPETENCIES
 Customer Discovery · User Interviews · Product Ownership · Prioritization & Tradeoffs · Evidence-backed Recommendations · Feedback Loops · Roadmap Judgment · API & Data Products · Developer Tools · B2B SaaS · Technical Constraints · Cross-functional Collaboration · Sales & Solutions Feedback Triage · Positioning · Packaging · Pricing Experiments · Go-to-Market · Stakeholder Influence · Agile Delivery
@@ -56,7 +56,9 @@ Customer Discovery · User Interviews · Product Ownership · Prioritization & T
 - TkXel / PopCorn: grew design into a department; shipped for TCS Pakistan, Ford, Barclays, NBCUniversal; co-founded agency work for Royal Balm and Fatburger.
 
 ## SELECTED IMPACT
-- Marketat / Whizpay / AdVu: current product leadership and ownership across AI drafting, cross-border payments, and ad-account analytics.
+- Marketat: product leadership for human-in-the-loop AI drafting with client approval in the loop.
+- Whizpay: product leadership for cross-border payments across ACH, Fedwire, and SWIFT rails.
+- AdVu: product ownership for ad-account analytics Q and A grounded in connected account data.
 - Unlayer: enterprise-grade SDK/editor product direction; packaging and upsell surfaces aligned to revenue; lower support load on critical editing flows.
 - Sendoso: ~30% MAU lift; Salesforce-linked campaign/send system; marketplace and admin improvements for global expansion readiness.
 - Phoenux: multi-region studio embedding product discovery and delivery with founders and cross-functional teams.
