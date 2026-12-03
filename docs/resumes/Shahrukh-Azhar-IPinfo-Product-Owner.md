@@ -5,12 +5,27 @@ linkedin.com/in/shahrukhazhar1 · shahrukhazhar.com
 **Target role:** Product Owner · B2B data, APIs, and developer products
 
 ## PROFESSIONAL SUMMARY
-Product owner–minded builder with 12+ years shipping B2B SaaS and developer tools from discovery through launch and adoption. Strong at customer interviews that go past feature requests, connecting API and data capabilities to real use cases, and making evidence-backed calls on what to pursue, test, defer, or stop. Led product experience for Unlayer’s embeddable builder SDK (developer tools / delivery formats) and Sendoso’s B2B platform during scale; founded Phoenux.Design to embed with founders, PMs, sales, and engineering on prioritization and GTM. Technically fluent across data products, APIs, integrations, and commercial packaging. Comfortable influencing without heavy process.
+Product owner–minded builder with 12+ years shipping B2B SaaS and developer tools from discovery through launch and adoption. Currently Product Lead at Marketat and Whizpay, and builder of AdVu (ad analytics Q&A). Strong at customer interviews that go past feature requests, connecting API and data capabilities to real use cases, and making evidence-backed calls on what to pursue, test, defer, or stop. Led product experience for Unlayer’s embeddable builder SDK (developer tools / delivery formats) and Sendoso’s B2B platform during scale; founded Phoenux.Design to embed with founders, PMs, sales, and engineering on prioritization and GTM. Technically fluent across data products, APIs, integrations, and commercial packaging. Comfortable influencing without heavy process.
 
 ## CORE COMPETENCIES
 Customer Discovery · User Interviews · Product Ownership · Prioritization & Tradeoffs · Evidence-backed Recommendations · Feedback Loops · Roadmap Judgment · API & Data Products · Developer Tools · B2B SaaS · Technical Constraints · Cross-functional Collaboration · Sales & Solutions Feedback Triage · Positioning · Packaging · Pricing Experiments · Go-to-Market · Stakeholder Influence · Agile Delivery
 
 ## PROFESSIONAL EXPERIENCE
+
+### Marketat — Remote (via Phoenux.Design)
+**Product Lead** | Present
+- Lead product for an AI drafting workflow where a person still reviews and the client still approves — human-in-the-loop by design, not automation theater.
+- Shape discovery, prioritization, and delivery with the Phoenux team so the product ships usable decisions, not just generated text.
+
+### Whizpay — Remote (via Phoenux.Design)
+**Product Lead** | Present
+- Lead product for cross-border payments: dollars in via ACH, Fedwire, or SWIFT, held and paid out locally; cards still on the roadmap.
+- Connect technical rails and compliance constraints to clear customer outcomes for founders and operators moving money across borders.
+
+### AdVu — Remote
+**Builder / Product Owner** | Present
+- Built AdVu so teams can connect ad accounts and ask what happened — answers grounded in those numbers, not generic chat.
+- Own problem framing, data/API surface choices, and the path from question to trustworthy analytics response.
 
 ### Phoenux.Design — Dubai, UAE / Remote
 **Founder & Principal Product Designer (product ownership across client engagements)** | Sep 2019 – Present
@@ -19,7 +34,7 @@ Customer Discovery · User Interviews · Product Ownership · Prioritization & T
 - Build lightweight feedback loops across sales, solutions, support, and engineering so market signals and support patterns shape the next bets.
 - Partner with commercial stakeholders on positioning and packaging; keep process pragmatic—enough structure to ship and learn, not bureaucracy.
 - Embed designers inside product orgs (Foodics, STC, Dealpath, Listen Labs, and enterprise/ServiceNow work) while staying accountable for adoption and delivery quality.
-- Current product leadership engagements through the studio include Marketat (human-in-the-loop AI drafts) and Whizpay (cross-border payments flows); built AdVu for ad-account analytics Q&A.
+- Studio vehicle for current product leadership on Marketat and Whizpay, plus building AdVu.
 
 ### Unlayer (YC W22) — Dubai, UAE
 **Lead Product Designer** | Aug 2022 – Jan 2026
@@ -57,6 +72,7 @@ Customer Discovery · User Interviews · Product Ownership · Prioritization & T
 - Co-founded a design and digital media agency; shipped web and brand work for consumer clients including Royal Balm and Fatburger.
 
 ## SELECTED IMPACT
+- Marketat / Whizpay / AdVu: current product leadership and ownership across AI drafting, cross-border payments, and ad-account analytics.
 - Unlayer: enterprise-grade SDK/editor product direction; packaging and upsell surfaces aligned to revenue; lower support load on critical editing flows.
 - Sendoso: ~30% MAU lift; Salesforce-linked campaign/send system; marketplace and admin improvements for global expansion readiness.
 - Phoenux: multi-region studio embedding product discovery and delivery with founders and cross-functional teams.
