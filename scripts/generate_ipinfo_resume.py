@@ -27,7 +27,7 @@ CONTACT = (
 SUMMARY = (
     "Product owner–minded builder with 12+ years shipping B2B SaaS and developer "
     "tools from discovery through launch and adoption. Currently Product Lead at "
-    "Marketat and Whizpay, and builder of AdVu (ad analytics Q&A). Strong at customer "
+    "Marketat and Whizpay, and builder of AdVu (ad analytics Q and A). Strong at customer "
     "interviews that go past feature requests, connecting "
     "API and data capabilities to real use cases, and making evidence-backed calls on "
     "what to pursue, test, defer, or stop. Led product experience for Unlayer’s "
