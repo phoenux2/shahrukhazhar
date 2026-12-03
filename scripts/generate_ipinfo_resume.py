@@ -28,13 +28,14 @@ SUMMARY = (
     "Product owner–minded builder with 12+ years shipping B2B SaaS and developer "
     "tools from discovery through launch and adoption. Currently Product Lead at "
     "Marketat and Whizpay, and builder of AdVu (ad analytics Q&A). Strong at customer "
-    "interviews that go past feature requests, connecting API and data capabilities to "
-    "real use cases, and making evidence-backed calls on what to pursue, test, defer, "
-    "or stop. Led product experience for Unlayer’s embeddable builder SDK (developer "
-    "tools / delivery formats) and Sendoso’s B2B platform during scale; founded "
-    "Phoenux.Design to embed with founders, PMs, sales, and engineering on "
-    "prioritization and GTM. Technically fluent across data products, APIs, "
-    "integrations, and commercial packaging. Comfortable influencing without heavy process."
+    "interviews that go past feature requests, connecting "
+    "API and data capabilities to real use cases, and making evidence-backed calls on "
+    "what to pursue, test, defer, or stop. Led product experience for Unlayer’s "
+    "embeddable builder SDK (developer tools / delivery formats) and Sendoso’s B2B "
+    "platform during scale; founded Phoenux.Design to embed with founders, PMs, sales, "
+    "and engineering on prioritization and GTM. Technically fluent across data "
+    "products, APIs, integrations, and commercial packaging. Comfortable influencing "
+    "without heavy process."
 )
 
 COMPETENCIES = (
@@ -47,15 +48,15 @@ COMPETENCIES = (
 
 EXPERIENCE = [
     {
-        "header": "Marketat — Remote (via Phoenux.Design)",
+        "header": "Marketat — Remote",
         "role": "Product Lead  |  Present",
         "bullets": [
             "Lead product for an AI drafting workflow where a person still reviews and the client still approves — human-in-the-loop by design, not automation theater.",
-            "Shape discovery, prioritization, and delivery with the Phoenux team so the product ships usable decisions, not just generated text.",
+            "Own discovery, prioritization, and delivery so the product ships usable decisions, not just generated text.",
         ],
     },
     {
-        "header": "Whizpay — Remote (via Phoenux.Design)",
+        "header": "Whizpay — Remote",
         "role": "Product Lead  |  Present",
         "bullets": [
             "Lead product for cross-border payments: dollars in via ACH, Fedwire, or SWIFT, held and paid out locally; cards still on the roadmap.",
@@ -79,60 +80,35 @@ EXPERIENCE = [
             "Build lightweight feedback loops across sales, solutions, support, and engineering so market signals and support patterns shape the next bets.",
             "Partner with commercial stakeholders on positioning and packaging; keep process pragmatic—enough structure to ship and learn, not bureaucracy.",
             "Embed designers inside product orgs (Foodics, STC, Dealpath, Listen Labs, and enterprise/ServiceNow work) while staying accountable for adoption and delivery quality.",
-            "Studio vehicle for current product leadership on Marketat and Whizpay, plus building AdVu.",
         ],
     },
     {
         "header": "Unlayer (YC W22) — Dubai, UAE",
         "role": "Lead Product Designer  |  Aug 2022 – Jan 2026",
         "bullets": [
-            "Led product experience for a widely adopted embeddable email/page builder SDK used by enterprises (e.g. Netflix, Bank of America, Fidelity)—developer tools with API-style integration and delivery-format constraints.",
-            "Connected technical capabilities (editor depth, templates, console, generative image workflows) to customer value for both developers embedding the SDK and end users editing content.",
-            "Partnered with product, engineering, and leadership on roadmap tradeoffs; clarified complex workflows while protecting power-user depth.",
-            "Drove monetization and packaging surfaces inside the product (upsells, plan gates, collaboration tiers) tied to usage and commercial outcomes—not vanity features.",
-            "Reduced support friction on high-volume workflows (e.g. image editing/resizing) by redesigning based on real failure patterns; improved discoverability and cut user errors.",
-            "Managed the template design function as a content/delivery surface with quality standards and throughput.",
+            "Led product experience for a widely adopted embeddable email/page builder SDK (Netflix, Bank of America, Fidelity)—developer tools with API-style integration and delivery-format constraints.",
+            "Connected technical capabilities to customer value for developers embedding the SDK and end users editing content; partnered with product/engineering on roadmap tradeoffs.",
+            "Drove packaging and monetization surfaces (upsells, plan gates, collaboration tiers) tied to usage and commercial outcomes.",
+            "Cut support friction on high-volume editing workflows from real failure patterns; managed template design as a delivery surface with quality standards.",
         ],
     },
     {
         "header": "Sendoso — Phoenix, AZ",
         "role": "Senior Product Designer  |  Oct 2019 – Jul 2022",
         "bullets": [
-            "Joined during Sendoso’s $100M raise; owned design across send flows, marketplace, tracking, Salesforce campaign linking, Teams & Users, and recipient experiences.",
-            "Conducted discovery with marketers and senders; mapped journey friction; reframed Touches from feature pile-ups into a guided creation system tied to CRM campaigns.",
-            "Raised monthly active users ~30% by unifying Touch creation, marketplace paths, and shared send visibility (tracker + notifications)—adoption as the success metric.",
-            "Triaged product and operational feedback with product, sales, and CX (e.g. seat limits, Active Admin workarounds) into prioritized in-product fixes and upgrade nudges.",
-            "Co-created Cameo integration for personalized video-with-gift; strong product marketing signal; stayed honest about mixed commercial outcomes and learning.",
+            "Joined during Sendoso’s $100M raise; owned send flows, marketplace, tracking, Salesforce campaign linking, Teams & Users, and recipient experiences.",
+            "Ran discovery with marketers and senders; reframed Touches into a guided CRM-linked system; raised monthly active users ~30% with adoption as the success metric.",
+            "Triaged sales/CX feedback into prioritized fixes and upgrade nudges; co-created Cameo integration and learned from mixed commercial outcomes.",
             "Designed Salesforce-managed-app and integration surfaces—bridging platform data, delivery formats, and seller workflows.",
         ],
     },
     {
-        "header": "Tintash — Lahore, Pakistan",
-        "role": "Senior UI/UX Designer  |  Feb 2019 – Oct 2019",
+        "header": "Earlier roles — Tintash, Kwanso, TkXel, PopCorn — Lahore, Pakistan",
+        "role": "Senior UI/UX Designer → UX Designer → Co-Founder  |  2014 – 2019",
         "bullets": [
-            "Designed web/mobile products for international clients; ran POC work that helped pre-sales validate demand and land engagements.",
-        ],
-    },
-    {
-        "header": "Kwanso — Lahore, Pakistan",
-        "role": "Senior UX Designer  |  May 2017 – Jan 2019",
-        "bullets": [
-            "Sole designer among 40+ engineers; reasoned daily about technical constraints while shipping retail, ecommerce, edtech, healthtech, and Whirlpool Bluetooth product experiences.",
-            "Helped startup clients present investable products; several raised $20M+ pre-seed with product clarity as a differentiator.",
-        ],
-    },
-    {
-        "header": "TkXel — Lahore, Pakistan",
-        "role": "UI/UX Designer  |  Feb 2014 – Sep 2016",
-        "bullets": [
-            "Grew design from a two-person function into a department; discovery through delivery for TCS Pakistan, Ford, Barclays, NBCUniversal, and other brands.",
-        ],
-    },
-    {
-        "header": "PopCorn — Lahore, Pakistan",
-        "role": "Co-Founder  |  Jan 2015 – Jan 2016",
-        "bullets": [
-            "Co-founded a design and digital media agency; shipped web and brand work for consumer clients including Royal Balm and Fatburger.",
+            "Tintash: web/mobile products and pre-sales POCs for international clients.",
+            "Kwanso: sole designer among 40+ engineers (retail, ecommerce, edtech, healthtech, Whirlpool Bluetooth); startup clients raised $20M+ pre-seed.",
+            "TkXel / PopCorn: grew design into a department; shipped for TCS Pakistan, Ford, Barclays, NBCUniversal; co-founded agency work for Royal Balm and Fatburger.",
         ],
     },
 ]
