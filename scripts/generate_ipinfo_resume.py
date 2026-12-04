@@ -36,7 +36,7 @@ SUMMARY = (
     "Product leader with 12+ years in B2B SaaS and developer tools, taking products from "
     "customer discovery through launch and adoption. Currently Product Lead at Whizpay and "
     "building Marketat AI as my own initiative. Recently fractional Design & Product Owner "
-    "at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable "
+    "at AdVu (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable "
     "SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews "
     "that get past feature requests, connecting API and data capabilities to real use "
     "cases, and evidence-backed calls on what to pursue, test, or stop."
@@ -82,7 +82,7 @@ EXPERIENCE = [
         ],
     },
     {
-        "company": "Adhoo",
+        "company": "AdVu",
         "location": "Remote",
         "title": "Fractional Design & Product Owner",
         "dates": "Apr 2026 – Aug 2026",
