@@ -34,7 +34,7 @@ HEADLINE = "Product Owner | Customer Discovery | B2B Data, APIs & Developer Tool
 
 SUMMARY = (
     "Product leader with 12+ years in B2B SaaS and developer tools, taking products from "
-    "customer discovery through launch and adoption. Currently Product Lead at Wisp and "
+    "customer discovery through launch and adoption. Currently Product Lead at Whizpay and "
     "building Marketat AI as my own initiative. Recently fractional Design & Product Owner "
     "at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable "
     "SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews "
@@ -62,7 +62,7 @@ SKILLS = [
 
 EXPERIENCE = [
     {
-        "company": "Wisp",
+        "company": "Whizpay",
         "location": "Remote",
         "title": "Product Lead",
         "dates": "Sep 2026 – Present",

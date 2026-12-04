@@ -4,7 +4,7 @@ Dubai, UAE | +92 324 4135852 | shahrukh@phoenux.design | linkedin.com/in/shahruk
 **Product Owner | Customer Discovery | B2B Data, APIs & Developer Tools**
 
 ## PROFESSIONAL SUMMARY
-Product leader with 12+ years in B2B SaaS and developer tools, taking products from customer discovery through launch and adoption. Currently Product Lead at Wisp and building Marketat AI as my own initiative. Recently fractional Design & Product Owner at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews that get past feature requests, connecting API and data capabilities to real use cases, and evidence-backed calls on what to pursue, test, or stop.
+Product leader with 12+ years in B2B SaaS and developer tools, taking products from customer discovery through launch and adoption. Currently Product Lead at Whizpay and building Marketat AI as my own initiative. Recently fractional Design & Product Owner at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews that get past feature requests, connecting API and data capabilities to real use cases, and evidence-backed calls on what to pursue, test, or stop.
 
 ## SKILLS
 - **Product:** Product Ownership, Product Discovery, Customer Interviews, Prioritization & Tradeoffs, Roadmapping, Idea-to-Launch Delivery, Feedback Loops, Evidence-based Recommendations
@@ -13,7 +13,7 @@ Product leader with 12+ years in B2B SaaS and developer tools, taking products f
 
 ## PROFESSIONAL EXPERIENCE
 
-### Product Lead | Wisp | Remote | Sep 2026 – Present
+### Product Lead | Whizpay | Remote | Sep 2026 – Present
 - Own product for a cross-border payments platform: USD inflows via ACH, Fedwire, and SWIFT, balance holding, and local payouts.
 - Translate partner-bank rails and compliance constraints into clear product scope, and sequence the roadmap including upcoming card issuing.
 
