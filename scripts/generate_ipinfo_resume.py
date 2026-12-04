@@ -26,10 +26,7 @@ BASENAME = "Shahrukh-Azhar-IPinfo-Product-Owner"
 FONT_DIR = Path("/usr/share/fonts/truetype/liberation")
 
 NAME = "SHAHRUKH AZHAR"
-CONTACT = (
-    "Dubai, UAE | +92 324 4135852 | shahrukh@phoenux.design | "
-    "linkedin.com/in/shahrukhazhar1 | shahrukhazhar.com"
-)
+CONTACT = "+92 324 4135852 | shahrukh@phoenux.design | linkedin.com/in/shahrukhazhar1 | shahrukhazhar.com"
 HEADLINE = "Product Owner | Customer Discovery | B2B Data, APIs & Developer Tools"
 
 SUMMARY = (
@@ -169,7 +166,7 @@ EXPERIENCE = [
 ]
 
 EDUCATION = (
-    "Bahria University, Lahore, Pakistan",
+    "Bahria University",
     "Bachelor of Science in Information Technology (Project Management focus) | 2014 – 2018",
 )
 
@@ -177,7 +174,7 @@ TOOLS = "Jira, Confluence, Notion, Google Analytics, Hotjar, Maze, Miro, Figma"
 
 
 def job_header(job: dict) -> str:
-    return f"{job['title']} | {job['company']} | {job['location']} | {job['dates']}"
+    return f"{job['title']} | {job['company']} | {job['dates']}"
 
 
 def build_markdown(path: Path):
