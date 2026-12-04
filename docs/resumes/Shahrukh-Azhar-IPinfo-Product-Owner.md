@@ -4,7 +4,7 @@ Dubai, UAE | +92 324 4135852 | shahrukh@phoenux.design | linkedin.com/in/shahruk
 **Product Owner | Customer Discovery | B2B Data, APIs & Developer Tools**
 
 ## PROFESSIONAL SUMMARY
-Product leader with 12+ years in B2B SaaS and developer tools, taking products from customer discovery through launch and adoption. Currently leading product at Marketat (AI drafting) and Whizpay (cross-border payments), and building AdVu (ad analytics). Previously led product experience for Unlayer's embeddable SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews that get past feature requests, connecting API and data capabilities to real use cases, and evidence-backed calls on what to pursue, test, or stop.
+Product leader with 12+ years in B2B SaaS and developer tools, taking products from customer discovery through launch and adoption. Currently Product Lead at Wisp and building Marketat AI as my own initiative. Recently fractional Design & Product Owner at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews that get past feature requests, connecting API and data capabilities to real use cases, and evidence-backed calls on what to pursue, test, or stop.
 
 ## SKILLS
 - **Product:** Product Ownership, Product Discovery, Customer Interviews, Prioritization & Tradeoffs, Roadmapping, Idea-to-Launch Delivery, Feedback Loops, Evidence-based Recommendations
@@ -13,17 +13,17 @@ Product leader with 12+ years in B2B SaaS and developer tools, taking products f
 
 ## PROFESSIONAL EXPERIENCE
 
-### Product Lead | Marketat | Remote | TBD – Present
-- Own product direction for an AI drafting platform built around human review and client approval before anything is sent.
-- Run discovery, prioritization, and delivery; define where automation stops and human judgment takes over.
-
-### Product Lead | Whizpay | Remote | TBD – Present
+### Product Lead | Wisp | Remote | Sep 2026 – Present
 - Own product for a cross-border payments platform: USD inflows via ACH, Fedwire, and SWIFT, balance holding, and local payouts.
 - Translate partner-bank rails and compliance constraints into clear product scope, and sequence the roadmap including upcoming card issuing.
 
-### Builder & Product Owner | AdVu | Remote | TBD – Present
-- Built an analytics assistant that connects to ad accounts and answers performance questions directly from account data.
-- Own problem framing, ad-platform data integration choices, and answer accuracy.
+### Founder & Product Lead | Marketat AI | Remote | Nov 2026 – Present
+- Own initiative: an AI drafting platform built around human review and client approval before anything is sent.
+- Run discovery, prioritization, and delivery; define where automation stops and human judgment takes over.
+
+### Fractional Design & Product Owner | Adhoo | Remote | Apr 2026 – Aug 2026
+- Fractional design and product ownership for an analytics assistant that connected to ad accounts and answered performance questions from account data.
+- Owned problem framing, ad-platform data integration choices, and answer accuracy through the engagement.
 
 ### Founder | Ferd.AI | Remote | Oct 2024 – Present (paused)
 - Built an AI agent for design ops and front-end handoff; paused it once foundation-model tooling overtook the approach rather than keep funding a weakening bet.

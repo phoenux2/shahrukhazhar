@@ -34,12 +34,12 @@ HEADLINE = "Product Owner | Customer Discovery | B2B Data, APIs & Developer Tool
 
 SUMMARY = (
     "Product leader with 12+ years in B2B SaaS and developer tools, taking products from "
-    "customer discovery through launch and adoption. Currently leading product at Marketat "
-    "(AI drafting) and Whizpay (cross-border payments), and building AdVu (ad analytics). "
-    "Previously led product experience for Unlayer's embeddable SDK (YC W22) and Sendoso's "
-    "B2B platform through its $100M raise. Known for interviews that get past feature "
-    "requests, connecting API and data capabilities to real use cases, and evidence-backed "
-    "calls on what to pursue, test, or stop."
+    "customer discovery through launch and adoption. Currently Product Lead at Wisp and "
+    "building Marketat AI as my own initiative. Recently fractional Design & Product Owner "
+    "at Adhoo (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable "
+    "SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews "
+    "that get past feature requests, connecting API and data capabilities to real use "
+    "cases, and evidence-backed calls on what to pursue, test, or stop."
 )
 
 SKILLS = [
@@ -60,36 +60,35 @@ SKILLS = [
     ),
 ]
 
-# Dates marked TBD need the real start month before sending.
 EXPERIENCE = [
     {
-        "company": "Marketat",
+        "company": "Wisp",
         "location": "Remote",
         "title": "Product Lead",
-        "dates": "TBD – Present",
-        "bullets": [
-            "Own product direction for an AI drafting platform built around human review and client approval before anything is sent.",
-            "Run discovery, prioritization, and delivery; define where automation stops and human judgment takes over.",
-        ],
-    },
-    {
-        "company": "Whizpay",
-        "location": "Remote",
-        "title": "Product Lead",
-        "dates": "TBD – Present",
+        "dates": "Sep 2026 – Present",
         "bullets": [
             "Own product for a cross-border payments platform: USD inflows via ACH, Fedwire, and SWIFT, balance holding, and local payouts.",
             "Translate partner-bank rails and compliance constraints into clear product scope, and sequence the roadmap including upcoming card issuing.",
         ],
     },
     {
-        "company": "AdVu",
+        "company": "Marketat AI",
         "location": "Remote",
-        "title": "Builder & Product Owner",
-        "dates": "TBD – Present",
+        "title": "Founder & Product Lead",
+        "dates": "Nov 2026 – Present",
         "bullets": [
-            "Built an analytics assistant that connects to ad accounts and answers performance questions directly from account data.",
-            "Own problem framing, ad-platform data integration choices, and answer accuracy.",
+            "Own initiative: an AI drafting platform built around human review and client approval before anything is sent.",
+            "Run discovery, prioritization, and delivery; define where automation stops and human judgment takes over.",
+        ],
+    },
+    {
+        "company": "Adhoo",
+        "location": "Remote",
+        "title": "Fractional Design & Product Owner",
+        "dates": "Apr 2026 – Aug 2026",
+        "bullets": [
+            "Fractional design and product ownership for an analytics assistant that connected to ad accounts and answered performance questions from account data.",
+            "Owned problem framing, ad-platform data integration choices, and answer accuracy through the engagement.",
         ],
     },
     {
