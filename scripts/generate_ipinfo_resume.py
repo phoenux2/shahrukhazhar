@@ -37,9 +37,10 @@ SUMMARY = (
     "customer discovery through launch and adoption. Currently Product Lead at Whizpay and "
     "building Marketat AI as my own initiative. Recently fractional Design & Product Owner "
     "at AdVu (Apr-Aug 2026). Previously led product experience for Unlayer's embeddable "
-    "SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Known for interviews "
-    "that get past feature requests, connecting API and data capabilities to real use "
-    "cases, and evidence-backed calls on what to pursue, test, or stop."
+    "SDK (YC W22) and Sendoso's B2B platform through its $100M raise. Comfortable with "
+    "agentic workflows and AI product surfaces. Known for interviews that get past feature "
+    "requests, connecting API and data capabilities to real use cases, and evidence-backed "
+    "calls on what to pursue, test, or stop."
 )
 
 SKILLS = [
@@ -51,7 +52,8 @@ SKILLS = [
     (
         "Technical",
         "APIs & SDKs, Data Products, Developer Tools, Salesforce Integrations, "
-        "Payment Rails (ACH, Fedwire, SWIFT), AI/LLM Products, Technical Constraints",
+        "Payment Rails (ACH, Fedwire, SWIFT), AI/LLM Products, Agentic Workflows, "
+        "Technical Constraints",
     ),
     (
         "Commercial",
@@ -77,7 +79,7 @@ EXPERIENCE = [
         "title": "Founder & Product Lead",
         "dates": "Nov 2026 – Present",
         "bullets": [
-            "Own initiative: an AI drafting platform built around human review and client approval before anything is sent.",
+            "Own initiative: an AI drafting platform with agentic workflows, built around human review and client approval before anything is sent.",
             "Run discovery, prioritization, and delivery; define where automation stops and human judgment takes over.",
         ],
     },
@@ -97,7 +99,7 @@ EXPERIENCE = [
         "title": "Founder",
         "dates": "Oct 2024 – Present (paused)",
         "bullets": [
-            "Built an AI agent for design ops and front-end handoff; paused it once foundation-model tooling overtook the approach rather than keep funding a weakening bet.",
+            "Built an AI agent for design ops and front-end handoff using agentic workflows; paused it once foundation-model tooling overtook the approach rather than keep funding a weakening bet.",
         ],
     },
     {
